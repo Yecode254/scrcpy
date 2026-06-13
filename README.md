@@ -1,1 +1,2 @@
 # scrcpy
+scrcpy means screencopy
